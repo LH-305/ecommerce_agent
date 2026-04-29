@@ -1,0 +1,6 @@
+@echo off
+echo 正在安装依赖...
+pip install -r requirements.txt
+echo 启动电商多Agent智能客服系统...
+python app.py
+pause
